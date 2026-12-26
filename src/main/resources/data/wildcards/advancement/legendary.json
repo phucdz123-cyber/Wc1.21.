@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:netherite_sword"
+		},
+		"title": {
+			"translate": "advancement.wildcards.legendary.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.legendary.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:incomprehensible",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:knowledge_book"
+		},
+		"title": {
+			"translate": "advancement.wildcards.what_is_this_game.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.what_is_this_game.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

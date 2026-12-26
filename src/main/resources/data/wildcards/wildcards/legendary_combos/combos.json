@@ -1,0 +1,97 @@
+[
+	{
+		"id": "wildcards:longinus",
+		"buff": { "type": "spear_charge", "durability_cost": 150, "cooldown_seconds": 15 },
+		"debuff": { "type": "no_spear_charge" }
+	},
+	{
+		"id": "wildcards:smash_bros",
+		"buff": { "type": "flag", "name": "smash_bros" },
+		"debuff": { "type": "flag", "name": "inverted_keys" }
+	},
+	{
+		"id": "wildcards:pharaohs_curse",
+		"buff": { "type": "pharaoh_sand", "spew_cost": 20, "spew_damage": 15, "spew_charge_seconds": 0.5, "storm_cost": 60, "storm_damage": 35, "bullet_cost": 5, "bullet_damage": 6, "bullet_charge_seconds": 0.5, "bullet_cooldown_seconds": 0.5, "bullet_speed": 2.0, "bullet_range": 28, "passive_seconds": 5 },
+		"debuff": { "type": "only_sand" }
+	},
+	{
+		"id": "wildcards:glass_cannon",
+		"buff": { "type": "damage_modifier", "scope": "attacker_player", "value": 0.75 },
+		"debuff": { "type": "attribute", "attribute": "max_health", "operation": "add_value", "value": -10.0 }
+	},
+	{
+		"id": "wildcards:titan",
+		"buff": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "max_health", "operation": "add_value", "value": 10.0 }, { "type": "attribute", "attribute": "scale", "operation": "add_multiplied_base", "value": 3.0 }] },
+		"debuff": { "type": "hunger_modifier", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:pocket_sized",
+		"buff": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "scale", "operation": "add_multiplied_base", "value": -0.5 }, { "type": "attribute", "attribute": "movement_speed", "operation": "add_multiplied_base", "value": 0.1 }] },
+		"debuff": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "max_health", "operation": "add_value", "value": -6.0 }, { "type": "damage_modifier", "scope": "attacker_player", "value": -0.3 }] }
+	},
+	{
+		"id": "wildcards:vampire",
+		"buff": { "type": "lifesteal", "fraction": 0.1 },
+		"debuff": { "type": "sunlight_burn", "extra_damage": 2 }
+	},
+	{
+		"id": "wildcards:moon_boots",
+		"buff": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "gravity", "operation": "add_multiplied_base", "value": -0.75 }, { "type": "attribute", "attribute": "safe_fall_distance", "operation": "add_value", "value": 25.0 }, { "type": "attribute", "attribute": "jump_strength", "operation": "add_multiplied_base", "value": 0.5 }] },
+		"debuff": { "type": "attribute", "attribute": "attack_damage", "operation": "add_value", "value": -2.0 }
+	},
+	{
+		"id": "wildcards:overclock",
+		"buff": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "attack_speed", "operation": "add_multiplied_base", "value": 0.5 }, { "type": "attribute", "attribute": "movement_speed", "operation": "add_multiplied_base", "value": 0.3 }, { "type": "attribute", "attribute": "block_break_speed", "operation": "add_multiplied_base", "value": 0.5 }] },
+		"debuff": { "type": "hunger_modifier", "value": 1.5 }
+	},
+	{
+		"id": "wildcards:keep_inventory",
+		"buff": { "type": "keep_inventory" },
+		"debuff": { "type": "bed_lock" }
+	},
+	{
+		"id": "wildcards:awww_man",
+		"buff": { "type": "spawn_ban", "entity_type": "minecraft:creeper" },
+		"debuff": { "type": "periodic_action", "action": "tnt", "interval_ticks": 200 }
+	},
+	{
+		"id": "wildcards:speedrunners_curse",
+		"buff": { "type": "sprint_speed", "value": 1.0 },
+		"debuff": { "type": "still_damage", "seconds": 3, "amount": 1 }
+	},
+	{
+		"id": "wildcards:totally_legit_rng",
+		"buff": { "type": "barter_boost", "multiplier": 32, "base_chance": 0.025 },
+		"debuff": { "type": "projectile_spread", "value": 10.0 }
+	},
+	{
+		"id": "wildcards:among_us",
+		"buff": { "type": "passive_loot", "count": 1, "ore_chance": 0.1 },
+		"debuff": { "type": "passive_rage", "chance": 0.8 }
+	},
+	{
+		"id": "wildcards:aura",
+		"buff": { "type": "aura", "hit_gain": 1, "kill_gain": 3, "boss_gain": 100, "threshold": 10 },
+		"debuff": { "type": "aura_penalty", "loss": 5, "damage_dealt": 0.5, "damage_taken": 0.5 }
+	},
+	{
+		"id": "wildcards:hellspawn",
+		"buff": { "type": "hellspawn_fire", "heal": 1 },
+		"debuff": { "type": "hellspawn_water", "amount": 2, "seconds": 0.5, "bottle": 6 }
+	},
+	{
+		"id": "wildcards:terra_firma",
+		"buff": { "type": "terra_firma", "chance": 0.5, "min_y": 63, "max_nearby": 8 },
+		"debuff": { "type": "release_the_kraken", "max_nearby": 6 }
+	},
+	{
+		"id": "wildcards:flaming_fist",
+		"buff": { "type": "flaming_fist", "fire_seconds": 4, "cook_seconds": 10 },
+		"debuff": { "type": "flaming_touch", "tool_damage": 2, "light_seconds": 5 }
+	},
+	{
+		"id": "wildcards:randomized_run",
+		"buff": { "type": "randomized_run" },
+		"debuff": { "type": "flag", "name": "no_crafting_table" }
+	}
+]

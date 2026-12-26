@@ -1,0 +1,52 @@
+{
+	"required": true,
+	"package": "dev.hungg.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractArrowMixin",
+		"AbstractFurnaceBlockEntityMixin",
+		"AbstractVillagerMixin",
+		"BedRuleMixin",
+		"BlockItemMixin",
+		"BlockMixin",
+		"ChickenMixin",
+		"ConsumableMixin",
+		"CreeperMixin",
+		"DragonHoldingPatternPhaseMixin",
+		"DragonPhaseAccessor",
+		"DragonSittingFlamingPhaseMixin",
+		"DragonSittingScanningPhaseMixin",
+		"DragonStrafePlayerPhaseMixin",
+		"ElderGuardianMixin",
+		"EndCrystalMixin",
+		"FallingBlockEntityAccessor",
+		"FishingHookMixin",
+		"FoodDataMixin",
+		"FrogAttackablesSensorMixin",
+		"FrogMixin",
+		"ItemMixin",
+		"ItemStackMixin",
+		"KineticWeaponMixin",
+		"LivingEntityMixin",
+		"MerchantOfferMixin",
+		"MobAccessor",
+		"MobMixin",
+		"PlayerAdvancementsMixin",
+		"PlayerMixin",
+		"ProjectileWeaponItemMixin",
+		"ProjectileMixin",
+		"ServerGamePacketListenerImplMixin",
+		"ServerLevelMixin",
+		"ServerPlayerGameModeMixin",
+		"ServerPlayerMixin",
+		"ShootTongueMixin",
+		"SnowballMixin",
+		"ThrownPotionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
