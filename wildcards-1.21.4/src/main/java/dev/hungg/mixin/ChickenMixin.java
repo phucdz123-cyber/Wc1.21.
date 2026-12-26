@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Chicken.class)
 public abstract class ChickenMixin {
-   @Inject(method = "aiStep", at = @At("HEAD"))
+   @Inject(method = "tickMovement", at = @At("HEAD"))
    private void wildcards$layDiamond(CallbackInfo ci) {
       EffectHooks.chickenTick((Chicken)this);
    }
