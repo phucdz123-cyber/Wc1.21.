@@ -1,0 +1,33 @@
+{
+	"required": true,
+	"package": "dev.hungg.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractWidgetMixin",
+		"ArmedEntityRenderStateMixin",
+		"AvatarRendererMixin",
+		"ButtonAccessor",
+		"CameraMixin",
+		"ClientLevelMixin",
+		"DebugScreenEntryListMixin",
+		"EnderDragonRendererMixin",
+		"FirstPersonItemFireMixin",
+		"GameRendererMixin",
+		"FontMixin",
+		"HudMixin",
+		"HumanoidModelMixin",
+		"ItemUseAnimationMixin",
+		"KeyboardHandlerMixin",
+		"KeyframeAnimationMixin",
+		"KeyboardInputMixin",
+		"LivingEntityRendererMixin",
+		"LocalPlayerMixin",
+		"OptionInstanceMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

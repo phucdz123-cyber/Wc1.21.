@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:plot_armor",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:nether_star"
+		},
+		"title": {
+			"translate": "advancement.wildcards.true_wither.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.true_wither.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

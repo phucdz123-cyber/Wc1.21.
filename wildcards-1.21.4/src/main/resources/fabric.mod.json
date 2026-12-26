@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "wildcards",
+	"version": "1.0.0",
+	"name": "Wildcards",
+	"description": "Every few minutes, pick 1 of 3 Wildcards. Each one is a buff with a catch, and it applies to the whole world for the rest of the run.",
+	"authors": [
+		"HunggViEn"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/wildcards"
+	},
+	"license": "MIT",
+	"icon": "assets/wildcards/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.hungg.Wildcards"
+		],
+		"client": [
+			"dev.hungg.client.WildcardsClient"
+		]
+	},
+	"mixins": [
+		"wildcards.mixins.json",
+		{
+			"config": "wildcards.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

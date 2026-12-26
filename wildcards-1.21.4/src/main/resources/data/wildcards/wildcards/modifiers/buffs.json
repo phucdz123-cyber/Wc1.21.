@@ -1,0 +1,883 @@
+[
+	{
+		"id": "wildcards:quick_feet",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": {"type": "attribute", "attribute": "movement_speed", "operation": "add_multiplied_base", "value": 0.1}
+	},
+	{
+		"id": "wildcards:prospector",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": {"type": "attribute", "attribute": "block_break_speed", "operation": "add_multiplied_base", "value": 0.15}
+	},
+	{
+		"id": "wildcards:iron_stomach",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": {"type": "hunger_modifier", "value": -0.2}
+	},
+	{
+		"id": "wildcards:sturdy",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": {"type": "attribute", "attribute": "max_health", "operation": "add_value", "value": 2}
+	},
+	{
+		"id": "wildcards:big_chungus",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": {"type": "attribute", "attribute": "max_health", "operation": "add_value", "value": 4}
+	},
+	{
+		"id": "wildcards:long_arms",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": {"type": "composite", "effects": [{"type": "attribute", "attribute": "block_interaction_range", "operation": "add_value", "value": 1.0}, {"type": "attribute", "attribute": "entity_interaction_range", "operation": "add_value", "value": 1.0}]}
+	},
+	{
+		"id": "wildcards:demolition_expert",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": {"type": "damage_modifier", "damage_tag": "minecraft:is_explosion", "scope": "involving_player", "value": 0.25}
+	},
+	{
+		"id": "wildcards:second_wind",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": {"type": "low_health_effect", "health_below": 6.0, "effect": "minecraft:regeneration", "amplifier": 1, "duration_ticks": 160, "cooldown_ticks": 1800}
+	},
+	{
+		"id": "wildcards:cave_eyes",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": {"type": "conditional_mob_effect", "effect": "minecraft:night_vision", "below_y": 0}
+	},
+	{
+		"id": "wildcards:sure_footed",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "step_height", "operation": "add_value", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:soft_landing",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "safe_fall_distance", "operation": "add_value", "value": 2.0 }
+	},
+	{
+		"id": "wildcards:sneaky_steps",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "sneaking_speed", "operation": "add_value", "value": 0.25, "display": "percent" }
+	},
+	{
+		"id": "wildcards:sharp_edge",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "attack_damage", "operation": "add_value", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:quick_hands",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "attack_speed", "operation": "add_multiplied_base", "value": 0.15 }
+	},
+	{
+		"id": "wildcards:iron_skin",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "armor", "operation": "add_value", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:knock_knock",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "attack_knockback", "operation": "add_value", "value": 0.2 }
+	},
+	{
+		"id": "wildcards:archers_eye",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_projectile", "scope": "attacker_player", "value": 0.1 }
+	},
+	{
+		"id": "wildcards:well_fed",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "food_modifier", "value": 0.3 }
+	},
+	{
+		"id": "wildcards:sturdy_tools",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "durability_modifier", "value": -0.2 }
+	},
+	{
+		"id": "wildcards:deep_lungs",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "oxygen_bonus", "operation": "add_value", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:scholar",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"stacking": "intensify",
+		"effect": { "type": "periodic_action", "action": "xp", "interval_ticks": 600, "amount": 5 }
+	},
+	{
+		"id": "wildcards:divers_pick",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "submerged_mining_speed", "operation": "add_value", "value": 0.5, "display": "percent" }
+	},
+	{
+		"id": "wildcards:sun_lover",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:speed", "when": "day" }
+	},
+	{
+		"id": "wildcards:delver",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:haste", "when": "underground" }
+	},
+	{
+		"id": "wildcards:plunder",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "loot_modifier", "chance": 0.15 }
+	},
+	{
+		"id": "wildcards:lucky_charm",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "luck", "operation": "add_value", "value": 1.0 }
+	},
+	{
+		"id": "wildcards:spry",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "jump_strength", "operation": "add_multiplied_base", "value": 0.15 }
+	},
+	{
+		"id": "wildcards:cool_headed",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["environment"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_fire", "scope": "victim_player", "value": -0.25 }
+	},
+	{
+		"id": "wildcards:padded_boots",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "fall_damage_multiplier", "operation": "add_multiplied_base", "value": -0.2 }
+	},
+	{
+		"id": "wildcards:blast_shield",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_explosion", "scope": "victim_player", "value": -0.2 }
+	},
+	{
+		"id": "wildcards:arrow_dodger",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_projectile", "scope": "victim_player", "value": -0.1 }
+	},
+	{
+		"id": "wildcards:extra_reach",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "entity_interaction_range", "operation": "add_value", "value": 0.5 }
+	},
+	{
+		"id": "wildcards:air_walker",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "jump_strength", "operation": "add_multiplied_base", "value": 0.35 }
+	},
+	{
+		"id": "wildcards:sprinter",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "movement_speed", "operation": "add_multiplied_base", "value": 0.18 }
+	},
+	{
+		"id": "wildcards:heavy_hitter",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "attack_damage", "operation": "add_multiplied_base", "value": 0.2 }
+	},
+	{
+		"id": "wildcards:stalwart",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "knockback_resistance", "operation": "add_value", "value": 0.3, "display": "percent" }
+	},
+	{
+		"id": "wildcards:blast_proof",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_explosion", "scope": "victim_player", "value": -0.3 }
+	},
+	{
+		"id": "wildcards:duelist",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "scope": "attacker_player", "value": 0.15 }
+	},
+	{
+		"id": "wildcards:camel",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "hunger_modifier", "value": -0.35 }
+	},
+	{
+		"id": "wildcards:hearty_meals",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "food_modifier", "value": 0.5 }
+	},
+	{
+		"id": "wildcards:masterwork",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "durability_modifier", "value": -0.4 }
+	},
+	{
+		"id": "wildcards:slow_mend",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"stacking": "intensify",
+		"effect": { "type": "periodic_action", "action": "heal", "interval_ticks": 400, "amount": 1 }
+	},
+	{
+		"id": "wildcards:pickaxe_prodigy",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "block_break_speed", "operation": "add_multiplied_base", "value": 0.3 }
+	},
+	{
+		"id": "wildcards:bounty",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "loot_modifier", "chance": 0.25 }
+	},
+	{
+		"id": "wildcards:deepslate_hide",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:resistance", "below_y": 0.0 }
+	},
+	{
+		"id": "wildcards:nether_native",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:fire_resistance", "when": "nether" }
+	},
+	{
+		"id": "wildcards:void_glider",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:slow_falling", "when": "end" }
+	},
+	{
+		"id": "wildcards:fair_weather",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "world_rule", "rule": "weather", "value": "clear" }
+	},
+	{
+		"id": "wildcards:snacker",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"stacking": "intensify",
+		"effect": { "type": "periodic_action", "action": "feed", "interval_ticks": 900, "amount": 1 }
+	},
+	{
+		"id": "wildcards:treasure_hunter",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "luck", "operation": "add_value", "value": 2.0 }
+	},
+	{
+		"id": "wildcards:adrenaline",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "low_health_effect", "health_below": 8.0, "effect": "minecraft:speed", "amplifier": 1, "duration_ticks": 200, "cooldown_ticks": 1200 }
+	},
+	{
+		"id": "wildcards:gills",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:water_breathing", "when": "in_water" }
+	},
+	{
+		"id": "wildcards:arrow_ward",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "damage_tag": "minecraft:is_projectile", "scope": "victim_player", "value": -0.3 }
+	},
+	{
+		"id": "wildcards:hardy",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "max_health", "operation": "add_multiplied_base", "value": 0.1 }
+	},
+	{
+		"id": "wildcards:explosive_arrows",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "explosive_arrows", "radius": 3 }
+	},
+	{
+		"id": "wildcards:parachute",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["movement"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:slow_falling", "when": "sneaking" }
+	},
+	{
+		"id": "wildcards:marathoner",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "movement_speed", "operation": "add_multiplied_base", "value": 0.12 }, { "type": "hunger_modifier", "value": -0.12 }] }
+	},
+	{
+		"id": "wildcards:dolphin_friend",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:dolphins_grace", "when": "in_water" }
+	},
+	{
+		"id": "wildcards:bloodlust",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "kill_streak_damage", "per_kill": 0.03, "max_kills": 30 }
+	},
+	{
+		"id": "wildcards:berserker",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "low_health_effect", "health_below": 4.0, "effect": "minecraft:strength", "amplifier": 1, "duration_ticks": 200, "cooldown_ticks": 1200 }
+	},
+	{
+		"id": "wildcards:leech",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"effect": { "type": "lifesteal", "fraction": 0.02 }
+	},
+	{
+		"id": "wildcards:rapid_mend",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "intensify",
+		"effect": { "type": "periodic_action", "action": "heal", "interval_ticks": 400, "amount": 1 }
+	},
+	{
+		"id": "wildcards:stonebreaker",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "block_break_speed", "operation": "add_multiplied_base", "value": 0.5 }
+	},
+	{
+		"id": "wildcards:compact_frame",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["movement"],
+		"effect": { "type": "attribute", "attribute": "scale", "operation": "add_multiplied_base", "value": -0.15 }
+	},
+	{
+		"id": "wildcards:bulwark",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "scope": "victim_player", "value": -0.15 }
+	},
+	{
+		"id": "wildcards:life_spring",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "max_health", "operation": "add_multiplied_base", "value": 0.2 }
+	},
+	{
+		"id": "wildcards:shadow_step",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["movement"],
+		"stacking": "unique",
+		"effect": { "type": "conditional_mob_effect", "effect": "minecraft:invisibility", "when": "sneaking" }
+	},
+	{
+		"id": "wildcards:gourmand",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "food_modifier", "value": 0.7 }
+	},
+	{
+		"id": "wildcards:heirloom_gear",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "durability_modifier", "value": -0.5 }
+	},
+	{
+		"id": "wildcards:medium_rare",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "auto_smelt" }
+	},
+	{
+		"id": "wildcards:the_horse_is_here",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["chaos"],
+		"stacking": "unique",
+		"effect": { "type": "the_horse" }
+	},
+	{
+		"id": "wildcards:super_jumper",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["movement"],
+		"effect": { "type": "composite", "effects": [{ "type": "attribute", "attribute": "jump_strength", "operation": "add_multiplied_base", "value": 0.3 }, { "type": "attribute", "attribute": "fall_damage_multiplier", "operation": "add_multiplied_base", "value": -0.25 }] }
+	},
+	{
+		"id": "wildcards:last_stand",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "low_health_effect", "health_below": 6.0, "effect": "minecraft:resistance", "amplifier": 2, "duration_ticks": 160, "cooldown_ticks": 2400 }
+	},
+	{
+		"id": "wildcards:giants_heart",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"effect": { "type": "attribute", "attribute": "max_health", "operation": "add_value", "value": 6.0 }
+	},
+	{
+		"id": "wildcards:merfolk",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["environment"],
+		"stacking": "unique",
+		"effect": { "type": "composite", "effects": [{ "type": "conditional_mob_effect", "effect": "minecraft:conduit_power", "when": "in_water" }, { "type": "water_damage_boost", "value": 0.2, "seconds": 10 }] }
+	},
+	{
+		"id": "wildcards:aegis",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"effect": { "type": "attribute", "attribute": "armor", "operation": "add_value", "value": 3.0 }
+	},
+	{
+		"id": "wildcards:executioner",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "scope": "attacker_player", "value": 0.3 }
+	},
+	{
+		"id": "wildcards:emerald_splash",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "emerald_splash", "interval_ticks": 2, "damage": 3, "spread": 2 }
+	},
+	{
+		"id": "wildcards:double_jump",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["movement"],
+		"stacking": "unique",
+		"effect": { "type": "double_jump", "power": 1.25 }
+	},
+	{
+		"id": "wildcards:timber",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "timber", "max_logs": 40 }
+	},
+	{
+		"id": "wildcards:portable_ender_chest",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "portable_ender_chest" }
+	},
+	{
+		"id": "wildcards:backstab",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "backstab", "bonus": 1.0 }
+	},
+	{
+		"id": "wildcards:parry",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "parry", "window_seconds": 0.4, "lockout_seconds": 1.0, "stagger_seconds": 0.5, "bonus": 0.5, "bonus_seconds": 5 }
+	},
+	{
+		"id": "wildcards:goomba_stomp",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "goomba_stomp", "min_damage": 2, "max_damage": 40, "bounce": 0.6, "bounce_held": 0.95 }
+	},
+	{
+		"id": "wildcards:door_pvp",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "door_pvp", "damage": 6, "attack_speed": 1.2 }
+	},
+	{
+		"id": "wildcards:slime_launcher",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["movement"],
+		"stacking": "unique",
+		"effect": { "type": "slime_launcher", "height": 15, "cooldown_seconds": 1 }
+	},
+	{
+		"id": "wildcards:youtubers_sleep_schedule",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "youtubers_sleep_schedule" }
+	},
+	{
+		"id": "wildcards:glider",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["movement"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "glider" }
+	},
+	{
+		"id": "wildcards:bonk",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"effect": { "type": "stun_chance", "chance": 0.08, "stun_seconds": 2.0 }
+	},
+	{
+		"id": "wildcards:green_thumb",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"stacking": "intensify",
+		"effect": { "type": "green_thumb", "radius": 2, "interval_seconds": 3 }
+	},
+	{
+		"id": "wildcards:diamond_chicken",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "diamond_chicken", "chance": 0.02, "lay_seconds": 60 }
+	},
+	{
+		"id": "wildcards:milk",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["chaos"],
+		"stacking": "unique",
+		"effect": { "type": "milk" }
+	},
+	{
+		"id": "wildcards:slime_rancher",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "slime_truce" }
+	},
+	{
+		"id": "wildcards:plot_twist",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["system"],
+		"stacking": "unique",
+		"effect": { "type": "plot_twist" }
+	},
+	{
+		"id": "wildcards:simon_says",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["chaos"],
+		"effect": { "type": "simon_says", "interval_seconds": 30, "window_seconds": 3, "damage": 2 }
+	},
+	{
+		"id": "wildcards:plot_armor",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "plot_armor", "freeze_seconds": 3, "heal_fraction": 0.5, "cooldown_seconds": 300 }
+	},
+	{
+		"id": "wildcards:silky_smooth",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "silk_touch" }
+	},
+	{
+		"id": "wildcards:untouchable",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"effect": { "type": "damage_modifier", "scope": "victim_player", "value": -0.3 }
+	},
+	{
+		"id": "wildcards:flexible_defense",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "flexible_defense" }
+	},
+	{
+		"id": "wildcards:vitamin_d",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "sun_effect", "effect": "minecraft:regeneration", "amplifier": 1, "duration_ticks": 2400 }
+	},
+	{
+		"id": "wildcards:sleep_well",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "sleep_reward", "effects": [{ "effect": "minecraft:regeneration", "amplifier": 0 }, { "effect": "minecraft:strength", "amplifier": 0 }], "duration_ticks": 2400 }
+	},
+	{
+		"id": "wildcards:gps",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "gps" }
+	},
+	{
+		"id": "wildcards:danger_sense",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "danger_sense" }
+	},
+	{
+		"id": "wildcards:illagers_truce",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "illager_truce" }
+	},
+	{
+		"id": "wildcards:infinite_stock",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "infinite_stock" }
+	},
+	{
+		"id": "wildcards:time_traveller_guy",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "time_travel", "seconds": 5, "cooldown_seconds": 60, "health_below": 0.5 }
+	},
+	{
+		"id": "wildcards:aww_man_aww_yeah",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["chaos"],
+		"stacking": "unique",
+		"effect": { "type": "creeper_fireworks" }
+	},
+	{
+		"id": "wildcards:banh_mi_bach_khoa",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "banh_mi", "explode_chance": 0.01, "damage": 15, "radius": 4 }
+	},
+	{
+		"id": "wildcards:magnetic",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["survival"],
+		"effect": { "type": "pickup_range", "range": 2 }
+	},
+	{
+		"id": "wildcards:how_to_fish",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "flag", "name": "how_to_fish" }
+	},
+	{
+		"id": "wildcards:efficient_excavator",
+		"polarity": "buff",
+		"rarity": "epic",
+		"categories": ["survival"],
+		"stacking": "unique",
+		"effect": { "type": "efficient_excavator" }
+	},
+	{
+		"id": "wildcards:tax_enforcer",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["survival"],
+		"effect": { "type": "tax_enforcer", "count": 1, "interval_seconds": 60 }
+	},
+	{
+		"id": "wildcards:tntennis",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["combat"],
+		"stacking": "unique",
+		"effect": { "type": "tntennis" }
+	},
+	{
+		"id": "wildcards:generous_serving",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["survival"],
+		"effect": { "type": "generous_serving", "chance": 0.15 }
+	},
+	{
+		"id": "wildcards:bottomless_quiver",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["combat"],
+		"effect": { "type": "bottomless_quiver", "chance": 0.125 }
+	},
+	{
+		"id": "wildcards:spare_change",
+		"polarity": "buff",
+		"rarity": "common",
+		"categories": ["system"],
+		"effect": { "type": "system_modifier", "kind": "reroll_grant", "value": 5.0 }
+	},
+	{
+		"id": "wildcards:lucky_draw",
+		"polarity": "buff",
+		"rarity": "uncommon",
+		"categories": ["system"],
+		"effect": { "type": "system_modifier", "kind": "rarity", "value": 0.2 }
+	},
+	{
+		"id": "wildcards:safety_pity",
+		"polarity": "buff",
+		"rarity": "rare",
+		"categories": ["system"],
+		"effect": { "type": "system_modifier", "kind": "pity", "value": -1.0 }
+	}
+]

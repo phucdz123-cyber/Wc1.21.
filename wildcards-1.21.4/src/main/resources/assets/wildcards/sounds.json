@@ -1,0 +1,26 @@
+{
+	"vine_boom": {
+		"sounds": [
+			{ "name": "wildcards:vine_boom", "stream": false }
+		],
+		"subtitle": "subtitles.wildcards.vine_boom"
+	},
+	"pharaohs_curse": {
+		"sounds": [
+			{ "name": "wildcards:pharaohs_curse", "stream": false }
+		],
+		"subtitle": "subtitles.wildcards.pharaohs_curse"
+	},
+	"squeaky": {
+		"sounds": [
+			{ "name": "wildcards:squeaky", "stream": false }
+		],
+		"subtitle": "subtitles.wildcards.squeaky"
+	},
+	"hells_kitchen": {
+		"sounds": [
+			{ "name": "wildcards:hells_kitchen", "stream": false }
+		],
+		"subtitle": "subtitles.wildcards.hells_kitchen"
+	}
+}

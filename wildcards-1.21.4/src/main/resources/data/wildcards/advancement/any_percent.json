@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:better_dragon",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:clock"
+		},
+		"title": {
+			"translate": "advancement.wildcards.any_percent.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.any_percent.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

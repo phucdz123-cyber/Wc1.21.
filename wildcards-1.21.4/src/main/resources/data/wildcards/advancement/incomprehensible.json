@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:not_like_this",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:enchanting_table"
+		},
+		"title": {
+			"translate": "advancement.wildcards.incomprehensible.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.incomprehensible.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

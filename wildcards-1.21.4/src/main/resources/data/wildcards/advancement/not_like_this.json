@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:painting"
+		},
+		"title": {
+			"translate": "advancement.wildcards.not_like_this.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.not_like_this.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

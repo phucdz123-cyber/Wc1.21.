@@ -1,0 +1,27 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:wither_rose"
+		},
+		"title": {
+			"translate": "advancement.wildcards.funny_number.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.funny_number.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true,
+		"hidden": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

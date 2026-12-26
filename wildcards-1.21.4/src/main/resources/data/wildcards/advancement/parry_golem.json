@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:iron_sword"
+		},
+		"title": {
+			"translate": "advancement.wildcards.parry_golem.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.parry_golem.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

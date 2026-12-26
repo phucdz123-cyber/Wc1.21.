@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:fermented_spider_eye"
+		},
+		"title": {
+			"translate": "advancement.wildcards.full_power.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.full_power.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

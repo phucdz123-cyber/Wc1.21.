@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:saddle"
+		},
+		"title": {
+			"translate": "advancement.wildcards.old_town_road.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.old_town_road.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:true_wither",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:dragon_head"
+		},
+		"title": {
+			"translate": "advancement.wildcards.better_dragon.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.better_dragon.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

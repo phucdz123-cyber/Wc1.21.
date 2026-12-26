@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:weird_ore",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:turtle_egg"
+		},
+		"title": {
+			"translate": "advancement.wildcards.triple_baby.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.triple_baby.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

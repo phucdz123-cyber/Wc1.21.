@@ -1,0 +1,27 @@
+{
+	"parent": "wildcards:legendary",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:dragon_egg"
+		},
+		"title": {
+			"translate": "advancement.wildcards.gotta_pick.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.gotta_pick.description"
+		},
+		"frame": "challenge",
+		"announce_to_chat": true,
+		"hidden": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

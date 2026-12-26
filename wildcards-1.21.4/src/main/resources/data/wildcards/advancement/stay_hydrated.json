@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:funny_number",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:water_bucket"
+		},
+		"title": {
+			"translate": "advancement.wildcards.stay_hydrated.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.stay_hydrated.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}

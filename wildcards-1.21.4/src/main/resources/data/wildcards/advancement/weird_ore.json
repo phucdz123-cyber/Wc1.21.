@@ -1,0 +1,26 @@
+{
+	"parent": "wildcards:this_is_wild",
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"icon": {
+			"id": "minecraft:diamond"
+		},
+		"title": {
+			"translate": "advancement.wildcards.weird_ore.title"
+		},
+		"description": {
+			"translate": "advancement.wildcards.weird_ore.description"
+		},
+		"frame": "task",
+		"announce_to_chat": true
+	},
+	"requirements": [
+		[
+			"done"
+		]
+	]
+}
